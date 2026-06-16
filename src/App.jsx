@@ -1,3 +1,4 @@
+import Branch2 from "./coponents/Branch2"
 
 
 function App() {
@@ -7,7 +8,7 @@ function App() {
     <>
       
 
-
+    <Branch2 />
 
       
     </>
