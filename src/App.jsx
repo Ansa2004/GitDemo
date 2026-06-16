@@ -1,3 +1,4 @@
+import Branch from "./components/Branch"
 
 
 function App() {
@@ -6,7 +7,7 @@ function App() {
   return (
     <>
       
-
+    <Branch />
 
 
       
